@@ -1,0 +1,100 @@
+Build a full-stack drag-and-drop UI builder application (like WeWeb)
+
+Tech Stack:
+
+Next.js 14+ with App Router (or Express + React)
+React + TypeScript
+Tailwind CSS
+PostgreSQL for persistence
+shadcn/ui components
+Drag-and-drop library (dnd-kit or React Beautiful DND)
+Zustand or React Context for state management
+Core Features:
+
+Canvas Editor
+
+Drag-and-drop component placement on a visual canvas
+Real-time preview of the design
+Grid or snap-to-grid alignment
+Zoom and pan controls
+Undo/redo functionality
+Component Palette
+
+Draggable components: Button, Text, Image, Container, Input, Card, etc.
+Component categories (Layout, Forms, Content, etc.)
+Search/filter components
+Custom component creation/templates
+Layers Panel
+
+Tree view of all canvas elements
+Show/hide layers
+Rename layers
+Drag to reorder layers
+Group/ungroup elements
+Properties Inspector
+
+Dynamic form based on selected component type
+Edit component properties: text, colors, spacing, sizing, etc.
+Layout properties: position, width, height, margin, padding
+Styling: background, border, shadow, opacity, etc.
+Binding/data source configuration
+Responsive Design
+
+Desktop, tablet, mobile breakpoints
+Responsive property editor
+Preview at different breakpoints
+Design System
+
+Color palette management
+Typography/font management
+Spacing/sizing scales
+Reusable component variants
+Code Export
+
+Export to React JSX
+Export to HTML/CSS
+Export to JSON (design definition)
+Copy component code
+Data Persistence
+
+Save designs to database
+Load/open existing designs
+Design versioning/history
+Publish designs
+UI/UX
+
+Clean, modern interface
+Dark mode support
+Keyboard shortcuts
+Context menus
+Inline editing
+Project Structure:
+
+/app
+  /api
+    /designs
+    /components
+/components
+  /canvas
+  /inspector
+  /layers
+  /palette
+/lib
+  /canvas
+  /drag-drop
+  /store
+/store
+  useDesignStore.ts
+  useEditorStore.ts
+Database Schema:
+
+Designs table: id, name, description, layout (JSON), createdAt, updatedAt
+Components table: id, designId, type, props (JSON), position, size, zIndex
+ComponentLibrary table: id, name, definition (JSON)
+Key Requirements:
+
+Performant canvas rendering (virtualize long component lists)
+Modular component system for easy extension
+Clean separation between UI editor and rendered output
+Real-time synchronization between all panels
+Type-safe component props and definitions
