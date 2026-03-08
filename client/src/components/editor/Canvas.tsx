@@ -73,7 +73,7 @@ export function Canvas() {
       className="flex-1 bg-zinc-950/50 overflow-auto relative design-canvas-bg"
       onClick={handleCanvasClick}
     >
-      <style dangerouslySetSetting={{__html: `
+      <style dangerouslySetInnerHTML={{__html: `
         .design-canvas-bg {
           background-image: radial-gradient(hsl(var(--muted-foreground)/0.15) 1px, transparent 1px);
           background-size: 20px 20px;
@@ -91,7 +91,7 @@ export function Canvas() {
             <div className="absolute inset-0 flex flex-col items-center justify-center text-muted-foreground pointer-events-none">
               <div className="w-24 h-24 mb-6 rounded-2xl border-2 border-dashed border-muted-foreground/30 flex items-center justify-center">
                 <svg className="w-8 h-8 opacity-20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinelinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
                 </svg>
               </div>
               <h2 className="text-xl font-medium text-foreground mb-2">Drag and drop to build</h2>
